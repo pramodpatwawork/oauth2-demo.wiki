@@ -34,6 +34,6 @@
   "n": "u4V_...", The modulus and exponent values for the RSA public key.
   "e": "AQAB" The modulus and exponent values for the RSA public key.
 }
-
+https://auth0.com/blog/demystifying-jose-jwt-family/
 ```
 * 
