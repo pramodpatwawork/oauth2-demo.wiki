@@ -8,3 +8,10 @@
 * In a way, scopes are the exact opposite of roles. They define the level of access that a client has to a user's resources. They can be used to restrict the information that a client can access about a user. Scopes help manage the granularity of data sharing between clients and users
 * A session represents a user's interaction with a Keycloak secured application during a single login session. Keycloak manages user sessions, ensuring that users are authenticated and authorized as they navigate between different applications within the same realm
 * Events provide audit and monitoring information about actions and operations within a realm. These events include user logins, account updates, token refreshes, and more. They're useful for tracking user activities and troubleshooting security‑related issues
+
+## KeyCloack Setup
+* https://www.keycloak.org/guides
+* https://github.com/keycloak/keycloak-quickstarts
+* Create Realm by importing json https://github.com/keycloak/keycloak-quickstarts/blob/main/nodejs/resource-server/config/realm-import.json
+* Bydefault keyckloack is non persistence it does require volume and database to persist configuration
+
